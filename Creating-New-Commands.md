@@ -49,4 +49,4 @@ Now that you have created an Interaction Handler, how exactly does Justine regis
 
 Now that you've specified the arguments to your command and created the logic behind it, we must now tell Justine that the command exists. The way this is done by exporting a `CommandInfo` object. A `CommandInfo` object contains two things; a `SlashCommandInfo` object and a reference to the Interaction Handler that performs the command. Once this object is exported, you will then need to create an entry for it in the `nameToCommand` object in `/src/commands/index.ts` which maps command names to their `CommandInfo` object as the name suggests. The key for the name in this object must match the name of the command, otherwise Justine won't be able to find it. See the file itself for some examples of how to add to it.
 
-After that, you're done! Your new command has been seen by the bot and will automatically be registered onto Discord within the hour.
+After that, you're done! Your new command has been seen by the bot and will automatically be registered onto Discord within an hour of the bot being rebuilt.
